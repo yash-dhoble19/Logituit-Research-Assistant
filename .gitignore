@@ -1,0 +1,7 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+data/crawl.json
+evaluation/live-*.json

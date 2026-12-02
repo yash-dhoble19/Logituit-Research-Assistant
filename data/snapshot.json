@@ -1,0 +1,537 @@
+{
+  "source_type": "curated_official_snapshot",
+  "collected_on": "2026-12-02",
+  "pages": [
+    {
+      "url": "https://logituit.com/",
+      "title": "Logituit home",
+      "category": "Company",
+      "sections": [
+        {
+          "heading": "Founding and focus",
+          "text": "Logituit was founded in 2010 by four multimedia specialists who had a combined 100+ years of embedded-systems experience. Its roots are in media-tech consulting and improving video playback across devices."
+        },
+        {
+          "heading": "Products and markets",
+          "text": "Logituit's product family covers LogixStream, LogixCMS, LogixPlay, LogixEngage and LogixEnrich. It serves streaming and media businesses and also develops automotive rear-seat entertainment. Its site showcases customer logos including Amazon, Zattoo, Sony LIV, Eros Now, Viacom18, Jio, ZEE5, Vi and NXP."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/about-us/",
+      "title": "About Logituit",
+      "category": "Company",
+      "sections": [
+        {
+          "heading": "Video-first engineering",
+          "text": "Logituit prioritizes video playback on web, mobile, smart TVs, set-top boxes, casting devices and gaming consoles. Its OTT stack brings together advertising, analytics and digital rights management (DRM)."
+        },
+        {
+          "heading": "Co-founders and leadership",
+          "text": "Sandeep Chandak is CEO and co-founder. Biswarup Dasgupta is CTO and co-founder. Murali Manohar heads systems engineering and is a co-founder. Srinivasan Sampath heads IoT and is a co-founder. The site also identifies Abhijit Kabra, Milind Gandhe and E.P. Easaw as independent directors."
+        },
+        {
+          "heading": "Company values and governance",
+          "text": "The site lists respect, innovation, service and enjoy as its four values. It provides a CSR policy and Form MGT-7A on its corporate governance section. Logituit is a registered trademark of Emtarang Techlabs Pvt. Ltd."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/contact/",
+      "title": "Contact Logituit",
+      "category": "Company",
+      "sections": [
+        {
+          "heading": "Office locations and contact",
+          "text": "Logituit lists Bengaluru and Pune in India and Irvine, California, in the United States. Its Bengaluru office is at Golden Enclave on Old Airport Road, its Pune office is at East Court in Viman Nagar, and its Irvine address is listed under Emtarang Techlabs LLC. The published contact email is marketing@logituit.com."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/careers/",
+      "title": "Logituit careers",
+      "category": "Company",
+      "sections": [
+        {
+          "heading": "Careers and team",
+          "text": "The careers page features testimonials from engineers and technical leads about early-career learning, teamwork and growth. It is the official starting point for listed opportunities and role details."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/expertise/",
+      "title": "Logituit technology expertise",
+      "category": "Services",
+      "sections": [
+        {
+          "heading": "AI/ML and cloud",
+          "text": "The expertise page describes natural language processing, image recognition and predictive analytics. It lists AWS, Azure and Google Cloud Platform (GCP) for media and OTT cloud solutions."
+        },
+        {
+          "heading": "Video engineering technologies",
+          "text": "Logituit lists adaptive bitrate streaming, content-aware encoding, 4K, immersive audio, HEVC/H.265 compression and MPEG-DASH. It highlights OTT and media as well as rear-seat entertainment."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/products/",
+      "title": "Logituit product portfolio",
+      "category": "Products",
+      "sections": [
+        {
+          "heading": "Portfolio at a glance",
+          "text": "LogixStream is a white-label OTT platform, LogixCMS manages video content, LogixPlay is a cross-platform media player, LogixEngage adds live audience interaction, and LogixEnrich applies AI to video content and metadata."
+        },
+        {
+          "heading": "Application ecosystem",
+          "text": "The products page describes LogixStream as including mobile and TV apps for over 15 platforms and over 100 third-party app integrations. It also highlights wearable, CarPlay and Android Auto integration."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/logixstream/?trk=article-ssr-frontend-pulse_little-text-block",
+      "title": "LogixStream",
+      "category": "Products",
+      "sections": [
+        {
+          "heading": "White-label OTT platform",
+          "text": "LogixStream is a customizable white-label streaming platform for launching and managing a branded OTT service. It combines a video CMS, encoding and transcoding, a customizable user experience, playback and monetization integrations."
+        },
+        {
+          "heading": "Migration and commercial models",
+          "text": "LogixStream describes migration of audio and video assets, customer data and payment history from an existing OTT platform. Its FAQ lists per-use, subscription, one-time license, pay-as-you-grow and other licensing models."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/logix-cms/",
+      "title": "LogixCMS",
+      "category": "Products",
+      "sections": [
+        {
+          "heading": "Video content management",
+          "text": "LogixCMS is a centralized OTT content management system. Operators can manage video libraries, upload in bulk, encode and transcode media, and use APIs for syndication. A content partner portal supports uploads, administration and reporting."
+        },
+        {
+          "heading": "Formats and customization",
+          "text": "LogixCMS lists formats including MP4, MOV, AVI and WMV and supports adaptive bitrate streaming. The product FAQ mentions customization of player skins, categories and content workflows."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/logix-cms/",
+      "title": "LogixPlay (LogixPlayer)",
+      "category": "Products",
+      "related_url": "https://logituit.com/logixplay/",
+      "sections": [
+        {
+          "heading": "Cross-platform video playback",
+          "text": "LogixPlay is an enterprise OTT media player for live streams and video on demand (VOD). The LogixPlay FAQ describes adaptive bitrate streaming (ABR), HLS, MPEG-DASH, MP4, subtitles, multiple audio tracks and DRM. The player supports low-latency playback and client-side and server-side ad insertion (CSAI and SSAI)."
+        },
+        {
+          "heading": "Supported devices",
+          "text": "LogixPlay platform coverage includes web HTML5, Android and iOS phones, Android TV, Apple TV (tvOS), Samsung Tizen, LG webOS, Fire TV, Roku, Chromecast, game consoles and set-top boxes."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/logix-engage/",
+      "title": "LogixEngage",
+      "category": "Products",
+      "sections": [
+        {
+          "heading": "Live interactivity",
+          "text": "LogixEngage provides video-synchronized polls, quizzes, auctions and other widgets for live streaming. Editorial tools can schedule or adjust interactive elements, and AI can trigger them based on context or audience behavior. Gaming elements include points and leaderboards. Live chat, contests and polls are highlighted for sports engagement."
+        },
+        {
+          "heading": "Monetization",
+          "text": "LogixEngage lists ads, sponsorship of interactive elements, paid interactions, premium messages and bonuses. Examples include live contests, sports broadcasts and interactive talk shows."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/logix-enrich/",
+      "title": "LogixEnrich",
+      "category": "Products",
+      "sections": [
+        {
+          "heading": "AI video enrichment",
+          "text": "LogixEnrich applies cloud-based AI and machine learning to generate video metadata, summarize content and create highlight reels. It supports scene analysis, automatic labeling, multilanguage subtitles and AI audio dubbing."
+        },
+        {
+          "heading": "Context-aware viewing features",
+          "text": "The product describes contextual ad placement, actor information, skip-intro and skip-credits cues, and matching products in videos for shopping. Scene analysis can also support content classifications and statutory warnings."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/services/",
+      "title": "Logituit services overview",
+      "category": "Services",
+      "sections": [
+        {
+          "heading": "Service areas",
+          "text": "Logituit offers OTT platform development, systems integration, cloud development, testing and quality assurance, UX and UI design, managed OTT services, and rear-seat entertainment engineering."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/ott-services/",
+      "title": "OTT services",
+      "category": "Services",
+      "sections": [
+        {
+          "heading": "Platform engineering and integration",
+          "text": "Logituit develops OTT apps and video CMS systems, integrates APIs, middleware and data, and works with CDNs, scorecards, analytics, DRM, advertising platforms, subscriptions and payments."
+        },
+        {
+          "heading": "Testing and quality assurance",
+          "text": "Logituit's streaming QA covers multiple devices with automated testing, cloud-based tests and internal device farms. Its page lists video and audio quality checks, performance testing and video analytics."
+        },
+        {
+          "heading": "LightningJS and managed services",
+          "text": "Logituit is a Metrological Lightning community partner. It uses LightningJS for apps on smart TVs, set-top boxes and streaming devices. Its OTT platform development description includes 24/7 infrastructure support."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/rear-seat-entertainment/",
+      "title": "Rear-seat entertainment (RSE)",
+      "category": "Services",
+      "sections": [
+        {
+          "heading": "Automotive systems and applications",
+          "text": "Logituit builds automotive rear-seat entertainment systems that can deliver streaming services, apps and over-the-air TV to passengers. Its application work includes OTT connectivity, UI design and QA. It lists Bluetooth, HDMI, Wi-Fi, USB, SD cards and DLNA."
+        },
+        {
+          "heading": "Middleware and platform development",
+          "text": "RSE middleware covers HMI frameworks, media player interfaces, protocol stacks, multicasting, distributed playback and multimedia engine integration. Platform work includes drivers and multi-display frameworks."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/digital-engineering-services/",
+      "title": "Digital engineering services",
+      "category": "Services",
+      "sections": [
+        {
+          "heading": "Digital transformation capabilities",
+          "text": "Logituit offers custom product development, legacy modernization, platform and cloud migration, DevOps, data warehouses and lakes, analytics and cross-platform mobile development."
+        },
+        {
+          "heading": "Emerging technology and QA",
+          "text": "Digital engineering services include AI/ML, IoT, blockchain, UX research and functional, performance and security testing."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/publishers/",
+      "title": "Solutions for publishers",
+      "category": "Services",
+      "sections": [
+        {
+          "heading": "Publishing video pipeline",
+          "text": "Logituit's publisher offering ingests existing catalogues, generates video with AI, enriches it for multiple languages, distributes it to OTT, LMS and FAST channels, then monetizes it through ads, subscriptions or licensing. The publisher retains ownership of its intellectual property."
+        },
+        {
+          "heading": "Language and education",
+          "text": "The company advertises lip-synced dubbing in more than 20 languages, embedded quizzes and curriculum-related metadata for educational publishers."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/amazon-vegaos/",
+      "title": "Amazon VegaOS engineering",
+      "category": "Services",
+      "sections": [
+        {
+          "heading": "Vega OS television apps",
+          "text": "Logituit markets Amazon VegaOS development and migration services for connected-TV apps. It describes integrations with Alexa, DRM, analytics, ad servers and payment systems, as well as architecture reuse and player performance tuning."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/knowledge-hubs/",
+      "title": "Logituit Knowledge Hub",
+      "category": "Company",
+      "sections": [
+        {
+          "heading": "Industry articles and company updates",
+          "text": "The Knowledge Hub aggregates blog posts, press updates and case studies. It includes material on client-side versus server-side ad insertion, viewer retention, OTT testing, large sports broadcasts and recent client deployments."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/faqs/",
+      "title": "Logituit FAQs",
+      "category": "Company",
+      "sections": [
+        {
+          "heading": "FAQ categories",
+          "text": "Logituit groups its frequently asked questions around services and products and provides a path to ask the company for more details."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/privacy-policy/",
+      "title": "Logituit privacy policy",
+      "category": "Company",
+      "sections": [
+        {
+          "heading": "Website data and cookies",
+          "text": "The published privacy policy discusses account session cookies, third-party embedded content and website tracking. Consult the original page for the applicable details."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2023/03/13/bringing-fifa-2022-live-action-to-over-40-lakh-viewers/",
+      "title": "FIFA 2022 smart-TV case study",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "FIFA 2022 delivery",
+          "text": "For an unnamed tier-one Indian media customer, Logituit delivered a FIFA 2022 smart-TV app for Samsung and LG in two months. The application used Logituit's Smart TV LogixPlayer, with live and on-demand DRM playback, multilingual feeds, 4K, ads, analytics and TV activation by OTP. Logituit reports reaching over 40 lakh viewers."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2026/08/05/powering-fifa-world-cup-2026-with-a-unified-multi-platform-video-experience/",
+      "title": "Mediacorp FIFA World Cup 2026 case study",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Unified Mediacorp playback",
+          "text": "Singapore broadcaster Mediacorp adopted LogixPlayer as a reusable player across its OTT, news and music properties. The project supported FIFA World Cup 2026 on mewatch and unified playback across web, mobile and connected TVs."
+        },
+        {
+          "heading": "Live sports viewing features",
+          "text": "The 2026 Mediacorp case study describes live scorecards, timeline markers and Start Over, plus adaptive bitrate streaming for live and on-demand playback. Logituit reports more reliable playback during high-concurrency events."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2026/07/16/the-fifa-world-cup-2026/",
+      "title": "FIFA 2026 and mewatch announcement",
+      "category": "Press",
+      "sections": [
+        {
+          "heading": "mewatch on LogixPlay",
+          "text": "The company's FIFA World Cup 2026 announcement identifies Mediacorp's streaming service mewatch as using LogixPlay for the event."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2024/02/15/built-brand-new-native-and-platform-agnostic-applications-for-ticker/",
+      "title": "Ticker News FAST applications",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Ticker News deployment",
+          "text": "Logituit used the WebGL-based LightningJS framework, native player integration and reusable components to build FAST apps for Ticker News. The case mentions Samsung Tizen and Comcast set-top-box applications and says Ticker launched with five FAST channels."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2024/02/19/seamless-ott-viewing-experience-for-indias-largest-cab-service-through-millions-of-rse-units/",
+      "title": "Cab fleet rear-seat streaming",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Playback in moving vehicles",
+          "text": "For an Indian media customer integrating OTT into a cab fleet, Logituit built a rear-seat entertainment app, connected fleet APIs for access control and tuned buffering and adaptive bitrate (ABR) behavior for changing mobile network conditions. Logituit reports deployment on millions of RSE units."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2025/01/27/the-ott-platform-revamped-with-40-cost-cutting-and-12000-of-massive-content-catalogue/",
+      "title": "Eros Now OTT revamp and cloud migration",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Migration and reported outcomes",
+          "text": "The Eros Now revamp included LogixPlayer integration, CMS deployment, an Azure-to-Google Cloud Platform (GCP) migration, automated media ingestion and refreshed mobile and web apps. Logituit reports a catalogue of 12,000, 39% more paid subscribers and 40% cloud savings."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2023/03/18/redefining-experience-with-customisable-playback-solution-for-100-million-users/",
+      "title": "Playback and interactive trivia for a major OTT platform",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Player and live quiz integration",
+          "text": "For an unnamed premium Indian OTT platform with over 100 million users, Logituit replaced existing video players with LogixPlayer, used LogixEngage to synchronize live trivia, and integrated a customized Chromecast receiver and download manager. Logituit reports an ad playback success rate above 90%."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2025/12/15/enabling-70-qa-cost-savings-through-end-to-end-test-automation-across-devices/",
+      "title": "Cross-device QA automation case study",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Reported QA outcomes",
+          "text": "For a Canadian OTT provider, Logituit reports a 95% reduction in test execution time and up to 70% QA cost savings. Its cross-platform test framework used a shared remote-navigation engine, locator-driven assertions and automated reports with screenshots, logs and failure traces."
+        },
+        {
+          "heading": "Automation coverage",
+          "text": "The framework tested UI controls, navigation, playback, search, profiles and payment flows across Samsung, LG, Roku, Android TV, Fire TV and tvOS. Mobile and web were also covered in the deployment."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2025/02/05/uninterrupted-music-experience-across-the-automotive-environments/",
+      "title": "Android Auto and CarPlay music integration",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Cross-platform in-car audio",
+          "text": "A Canadian video software provider extended a React Native music app to Android Auto and Apple CarPlay. Logituit used the Android MediaSession API and the CarPlay Media Playback API with native modules, preserved synchronized playback, and supported music, podcasts, live radio and playlists."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2026/08/28/streamlining-apple-content-delivery-with-automated-packaging-and-compliance/",
+      "title": "Eros Now Apple content delivery automation",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Apple compliance and packaging",
+          "text": "Logituit automated Eros Now's Apple delivery process. The workflow fetched metadata and media assets, inserted required black frames, generated Apple XML, built .itmsp packages and submitted batches through Apple Transporter."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2026/08/28/modernizing-amazon-content-delivery-for-faster-more-reliable-distribution/",
+      "title": "Eros Now Amazon delivery modernization",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Amazon content delivery",
+          "text": "Logituit's Amazon delivery case study describes replacing manual asset retrieval from Google Cloud Storage and manual preparation steps with an automated delivery workflow for Eros Now."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2025/10/24/accelerating-ahas-ott-growth-on-vega-os-with-reusable-architecture-and-instant-ad-revenue/",
+      "title": "Aha streaming on Amazon Vega OS",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Vega OS launch for Aha",
+          "text": "Aha's Vega OS launch faced missing official ad SDK support during early development, frequent platform changes and player and analytics integration work. Logituit used a reusable architecture and integrated Shaka Player via HTML5 MSE/EME for adaptive playback."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2025/10/24/optimizing-live-news-for-abp-news-on-vega-os-delivering-60-faster-screen-transitions/",
+      "title": "ABP News Vega OS optimization",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Performance outcome",
+          "text": "The ABP News case study describes fixing focus behavior and sluggish UI on the app for Vega OS. Logituit reports 60% faster screen transitions."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/category/case-study/",
+      "title": "Case study archive",
+      "category": "Case study",
+      "sections": [
+        {
+          "heading": "Selected projects and results",
+          "text": "The case study archive includes video delivery projects for Eros Now, Vusion electronic shelf-label demonstrations, BARC India, warehouse and aisle monitoring, and Vega OS deployments for Aha, Airtel Xstream, ZEE5, Sun NXT and ABP News. Its reported app-performance figures include 40% for Airtel Xstream and 35% for Sun NXT."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/category/press/",
+      "title": "Logituit press archive",
+      "category": "Press",
+      "sections": [
+        {
+          "heading": "MediaTech membership and board",
+          "text": "Logituit announced Silver+ membership of the International Association of MediaTech (IAMT) in August 2026. The press archive also lists the announcement of Abhijit Kabra's appointment to the board and the mewatch FIFA 2026 update."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2025/04/22/nab-show-2025-las-vegas-event-highlights/",
+      "title": "NAB Show 2025 highlights",
+      "category": "Press",
+      "sections": [
+        {
+          "heading": "Las Vegas product showcase",
+          "text": "At its NAB Show debut, Logituit showcased its LogixStream ecosystem including LogixEngage, LogixPlayer, LogixEnrich and LogixCMS. Interactive video features were a focus of the LogixEngage demonstration."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2025/07/22/ibc-2025/",
+      "title": "IBC 2025 event",
+      "category": "Press",
+      "sections": [
+        {
+          "heading": "IBC product showcase",
+          "text": "The IBC 2025 page promotes LogixStream and highlights its white-label OTT platform, AI-powered video content management and cross-platform player."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/category/blogs/",
+      "title": "Logituit blog archive",
+      "category": "Blog",
+      "sections": [
+        {
+          "heading": "Engineering blog topics",
+          "text": "The archive covers video player design, Amazon Vega OS, viewer retention, ad insertion and automated OTT testing, alongside articles on emerging video formats and event streaming."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2025/10/27/amazon-vega-os-a-new-era-for-fire-tv/",
+      "title": "Amazon Vega OS overview",
+      "category": "Blog",
+      "sections": [
+        {
+          "heading": "Fire TV operating system",
+          "text": "Logituit's blog introduces Vega OS as part of Amazon's Fire TV ecosystem and discusses what it means for OTT application development."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2025/12/03/from-kepler-to-amazon-vega-my-20-month-journey-building-the-future-of-tv-with-react-native/",
+      "title": "From Kepler to Vega with React Native",
+      "category": "Blog",
+      "sections": [
+        {
+          "heading": "Engineering experience on VegaOS",
+          "text": "This article follows the transition from Kepler to VegaOS, a Linux-based alternative to Android-based Fire OS, through a TV app development project using React Native."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/2026/03/16/video-player-the-invisible-engine-of-ott-success/",
+      "title": "Why the video player matters to OTT",
+      "category": "Blog",
+      "sections": [
+        {
+          "heading": "Playback as OTT infrastructure",
+          "text": "This Logituit blog focuses on the video player as a core element of an OTT service and on the playback experience as a product concern."
+        }
+      ]
+    },
+    {
+      "url": "https://logituit.com/wp-content/uploads/2024/10/OTT_Streaming_Platforms_final.pdf",
+      "title": "OTT streaming platforms whitepaper",
+      "category": "Whitepaper",
+      "sections": [
+        {
+          "heading": "Streaming architecture",
+          "text": "Logituit's whitepaper lists HLS, DASH and CMAF streaming technologies and discusses integrating transcoding, digital rights management and LogixPlayer into an OTT delivery platform."
+        }
+      ]
+    }
+  ]
+}
